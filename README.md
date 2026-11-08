@@ -1,12 +1,12 @@
 # HomeConnectLocal für FHEM
 
-**Stabile Version: 1.59-7 (22.10.2026)** · **Entwicklungszweig: 1.60-0 (Kühlschrank-Test, nicht freigegeben)**
+**Stabile Version: 1.71
 
 HomeConnectLocal bindet kompatible Home-Connect-Hausgeräte **direkt über das lokale Netzwerk** in FHEM ein. Die Kommunikation erfolgt je nach Gerät per **TLS-PSK oder AES über WebSocket**. Für die laufende lokale Steuerung ist keine Home-Connect-Cloudverbindung erforderlich.
 
 > **Wichtig:** Nicht jedes Home-Connect-Gerät ist automatisch kompatibel. Für jedes Gerätemodell werden passende XML-Beschreibungen sowie die für die lokale Verbindung erforderlichen Zugangsdaten benötigt.
 
-## Unterstützte Geräte (1.59-7)
+## Unterstützte Geräte (1.71)
 
 | Gerätetyp | `deviceType` | aktueller Status |
 | --- | --- | --- |
@@ -16,6 +16,7 @@ HomeConnectLocal bindet kompatible Home-Connect-Hausgeräte **direkt über das l
 | Waschtrockner | `washerdryer` | getestet |
 | Trockner | `dryer` | experimentell |
 | Backofen | `oven` | getestet |
+| Kühlschrank | `fridge` | getestet |
 
 Welche Funktionen tatsächlich verfügbar sind, hängt von Modell, XML-Mapping und den zur Laufzeit vom Gerät gemeldeten Berechtigungen ab. **Kühl-/Gefriergeräte sind erst Gegenstand der noch ungetesteten Entwicklungsversion 1.60-0.**
 
