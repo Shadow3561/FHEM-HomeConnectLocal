@@ -1,0 +1,1 @@
+9e9bfcb01b69d4a5707e75b019f347be7467c4e6a27f34b8894cab26a066284d  HomeConnectLocal.fhem

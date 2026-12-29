@@ -1,0 +1,49 @@
+#% BEGIN
+#% api_version: 1
+#% id: HomeConnectLocal
+#% title: HomeConnectLocal
+#% title_DE: HomeConnectLocal
+#% version: '1.71'
+#% summary: Connects Home Connect appliances locally to FHEM.
+#% summary_DE: Bindet Home-Connect-Hausgeräte direkt und lokal in FHEM ein.
+#% description: |
+#%   Connects compatible Home Connect appliances directly over the local
+#%   network using TLS-PSK or AES WebSocket communication. Device-specific
+#%   profiles are not included. Obtain them with the separate Home Connect
+#%   Profile Downloader:
+#%   https://github.com/bruestel/homeconnect-profile-downloader/releases/latest
+#%
+#%   Keep the downloaded JSON file private; it contains pairing and encryption
+#%   data. Copy the matching DeviceDescription.xml and FeatureMapping.xml files
+#%   to the mapping directory on the FHEM host.
+#%
+#%   OpenSSL is required on the host for TLS connections. The Perl module
+#%   Crypt::Mode::CBC is also required. See the project README for details.
+#% description_DE: |
+#%   Bindet kompatible Home-Connect-Hausgeräte direkt über das lokale Netzwerk
+#%   per TLS-PSK oder AES-WebSocket in FHEM ein. Gerätespezifische Profile sind
+#%   nicht enthalten. Sie müssen mit dem separaten Home Connect Profile
+#%   Downloader beschafft werden:
+#%   https://github.com/bruestel/homeconnect-profile-downloader/releases/latest
+#%
+#%   Die heruntergeladene JSON-Datei enthält vertrauliche Pairing- und
+#%   Verschlüsselungsdaten und muss privat bleiben. Die passenden Dateien
+#%   DeviceDescription.xml und FeatureMapping.xml werden in das Mapping-
+#%   Verzeichnis des FHEM-Hosts kopiert.
+#%
+#%   Für TLS-Verbindungen wird OpenSSL auf dem Host benötigt. Zusätzlich ist
+#%   das Perl-Modul Crypt::Mode::CBC erforderlich. Details stehen in der README.
+#% category: Home Automation
+#% category_DE: Hausautomation
+#% tags:
+#%   - Home Connect
+#%   - Bosch
+#%   - Siemens
+#%   - BSH
+#% requires:
+#%   perl:
+#%     Crypt::Mode::CBC: 0
+#% repositories:
+#%   - url: https://raw.githubusercontent.com/Shadow3561/FHEM-HomeConnectLocal/main/controls_homeconnectlocal.txt
+#% restart_required: true
+#% END
